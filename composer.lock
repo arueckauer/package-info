@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "a6b7af614f3a7f73d82fc23df0caa2ec",
+    "content-hash": "80c8f518fb01bd7d683874e837d8e0a5",
     "packages": [
         {
             "name": "brick/varexporter",
@@ -3409,16 +3409,16 @@
     "packages-dev": [
         {
             "name": "carthage-software/mago",
-            "version": "1.61.0",
+            "version": "1.66.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/carthage-software/mago.git",
-                "reference": "08934a6e3925cc1c836041efc931505330911f6e"
+                "reference": "f8bdd302b20c95a44fc71f65547a53ea76d36c09"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/carthage-software/mago/zipball/08934a6e3925cc1c836041efc931505330911f6e",
-                "reference": "08934a6e3925cc1c836041efc931505330911f6e",
+                "url": "https://api.github.com/repos/carthage-software/mago/zipball/f8bdd302b20c95a44fc71f65547a53ea76d36c09",
+                "reference": "f8bdd302b20c95a44fc71f65547a53ea76d36c09",
                 "shasum": ""
             },
             "require": {
@@ -3461,7 +3461,7 @@
             ],
             "support": {
                 "issues": "https://github.com/carthage-software/mago/issues",
-                "source": "https://github.com/carthage-software/mago/tree/1.61.0"
+                "source": "https://github.com/carthage-software/mago/tree/1.66.0"
             },
             "funding": [
                 {
@@ -3469,8 +3469,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-21T21:46:25+00:00",
-            "published-time": "2026-11-21T21:47:01+00:00"
+            "time": "2026-12-12T13:10:02+00:00",
+            "published-time": "2026-12-12T13:11:00+00:00"
         },
         {
             "name": "ergebnis/composer-normalize",
